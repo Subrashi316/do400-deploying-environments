@@ -16,7 +16,7 @@ pipeline {
         sh ''' 
 	    ./mvnw package -DskipTests -Dquarkus.package.type=uber-jar
 	'''
-	archiveArtifacts 'target/* .jar'
+	archiveArtifacts 'target/*.jar'
       }
     }
   }
